@@ -1,0 +1,1 @@
+console.log("Oops! Please add either `/esm` or `/cjs` according to your requirements");
